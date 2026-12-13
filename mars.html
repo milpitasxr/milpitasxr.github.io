@@ -127,6 +127,24 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
 </section>
 
 <style>
+.pics{padding:0 0 5rem}
+.pics figure{margin:0}
+.pics img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:var(--paper2)}
+.pics .a{display:flex;flex-direction:column}.pics .a img{flex:1;min-height:0;height:100%}
+.pics .a{grid-column:1/9;grid-row:1/3}
+.pics .b,.pics .c{grid-column:9/13}
+.pics figcaption{font:500 .8rem/1.4 "IBM Plex Mono",monospace;color:var(--ink3);margin-top:.6rem}
+@media(max-width:900px){.pics .a,.pics .b,.pics .c{grid-column:1/-1;grid-row:auto}}
+</style>
+<section class="pics">
+  <div class="wrap grid" style="row-gap:2rem">
+    <figure class="a" data-sa="up"><img src="mars-1.webp" alt="Team members presenting a lesson to a room of middle school students" loading="lazy" width="1600" height="992"><figcaption>Team members leading a MARS session</figcaption></figure>
+    <figure class="b" data-sa="up" data-d="1"><img src="mars-2.webp" alt="Students working on laptops during a MARS class" loading="lazy" width="1000" height="620"><figcaption>Students following along on laptops</figcaption></figure>
+    <figure class="c" data-sa="up" data-d="2"><img src="mars-3.webp" alt="A lesson on forces shown on classroom screens" loading="lazy" width="1000" height="620"><figcaption>A lesson on forces</figcaption></figure>
+  </div>
+</section>
+
+<style>
 .past{padding:5rem 0;border-top:1px solid var(--rule)}
 .past h2{grid-column:1/6}
 .past dl{grid-column:7/13;border-top:1px solid var(--ink)}
